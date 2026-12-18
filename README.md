@@ -46,7 +46,6 @@ Where this started. During a stay in Buenos Aires in 2010 I wrote a public trans
 
 - A PyTorch model that predicts benchmark-relative stock moves from a local Interactive Brokers data warehouse: intraday and daily bars, implied volatility, borrow fees, news embeddings, and point-in-time fundamentals. Signals go to a human; it never trades on its own.
 - A dual RTX 3090 rig for running open-weight LLMs locally.
-- My [CV](https://github.com/Hellek1/david_hellekalek_cv) is LaTeX, built in a Docker container on GitHub Actions and published as a release.
 
 ## Find me
 
