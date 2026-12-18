@@ -50,4 +50,4 @@ Where this started. During a stay in Buenos Aires in 2010 I wrote a public trans
 
 ## Find me
 
-[LinkedIn](https://linkedin.com/in/david84/) · [CV as PDF](https://github.com/Hellek1/david_hellekalek_cv/releases/download/latest/david_hellekalek_cv_public.pdf)
+[LinkedIn](https://linkedin.com/in/david84/)
